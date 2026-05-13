@@ -56,7 +56,7 @@ namespace TelemetriApp
                 "data in real time during competition.\n\n" +
                 "The MCP2515 CAN Bus module on the vehicle reads speed, voltage,\n" +
                 "temperature and energy data, then transmits it wirelessly via\n" +
-                "LoRa E22 module to the receiver LoRa E22 module at the pit area.\n" +
+                "LoRa E32 module to the receiver LoRa E32 module at the pit area.\n" +
                 "This application visualizes the incoming data instantly.";
             descLabel.Font = new Font("Segoe UI", 11);
             descLabel.ForeColor = Color.FromArgb(200, 210, 230);
@@ -76,7 +76,7 @@ namespace TelemetriApp
 
             // ── FEATURES ──
             string[] features = {
-                "📡  Wireless real-time data acquisition via LoRa E22 module",
+                "📡  Wireless real-time data acquisition via LoRa E32 module",
                 "🔌  Direct vehicle data access through MCP2515 CAN Bus integration",
                 "🏎️  Real-time speed monitoring (km/h) — progress bar display",
                 "⚡  Battery voltage monitoring — circular gauge display",
@@ -124,7 +124,7 @@ namespace TelemetriApp
             Label techDetail = new Label();
             techDetail.Text =
                 "Platform   :  Windows Forms (.NET)\n" +
-                "Hardware  :  MCP2515 CAN Bus  +  LoRa E22 (433/868 MHz)\n" +
+                "Hardware  :  MCP2515 CAN Bus  +  LoRa E32 (433/868 MHz)\n" +
                 "Protocol   :  CAN Bus  →  UART  →  LoRa RF  →  Serial Port\n" +
                 "Logging    :  CSV (Time; Speed; Voltage; Temperature; Energy)";
             techDetail.Font = new Font("Consolas", 9.5f);
