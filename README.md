@@ -1,10 +1,10 @@
 <div align="center">
 
-  # 🚗 TelemetriApp
+# 🚗 TelemetriApp
 ### Real-Time Wireless Telemetry System for Electric Race Vehicles
 
 [![Platform](https://img.shields.io/badge/Platform-Windows%20Forms-blue?style=flat-square&logo=windows)](https://github.com/Ilaydabzdmr/TelemetriApp)
-[![Hardware](https://img.shields.io/badge/Hardware-MCP2515%20%2B%20LoRa%20E22-informational?style=flat-square)](https://github.com/Ilaydabzdmr/TelemetriApp)
+[![Hardware](https://img.shields.io/badge/Hardware-MCP2515%20%2B%20LoRa%20E32-informational?style=flat-square)](https://github.com/Ilaydabzdmr/TelemetriApp)
 [![Protocol](https://img.shields.io/badge/Protocol-CAN%20Bus%20%2F%20UART%20%2F%20LoRa%20RF-9cf?style=flat-square)](https://github.com/Ilaydabzdmr/TelemetriApp)
 [![Competition](https://img.shields.io/badge/Teknofest-International%20Efficiency%20Challenge%202024-red?style=flat-square)](https://www.teknofest.org)
 [![Team](https://img.shields.io/badge/Team-TeamEfe-orange?style=flat-square)](https://github.com/Ilaydabzdmr/TelemetriApp)
@@ -17,7 +17,7 @@
 
 **TelemetriApp** is a real-time telemetry monitoring application developed for the **International Efficiency Challenge** competition at **Teknofest 2024** by **TeamEfe**.
 
-The system reads live vehicle data from the **MCP2515 CAN Bus module** mounted on the electric race car. This data is then transmitted wirelessly via **LoRa E22 RF modules** from the vehicle to the pit area receiver, where TelemetriApp visualizes and logs everything instantly.
+The system reads live vehicle data from the **MCP2515 CAN Bus module** mounted on the electric race car. This data is then transmitted wirelessly via **LoRa E32 RF modules** from the vehicle to the pit area receiver, where TelemetriApp visualizes and logs everything instantly.
 
 > *Built under competition pressure, designed to perform on race day.*
 
@@ -39,8 +39,8 @@ The system reads live vehicle data from the **MCP2515 CAN Bus module** mounted o
     <td align="center"><b>ℹ️ About — Project Info</b></td>
   </tr>
   <tr>
-   <td><img src="screenshots/Port.png" width="420"/></td>
-   <td><img src="screenshots/About.png" width="420"/></td>
+    <td><img src="screenshots/Port.png" width="420"/></td>
+    <td><img src="screenshots/About.png" width="420"/></td>
   </tr>
 </table>
 
@@ -50,7 +50,7 @@ The system reads live vehicle data from the **MCP2515 CAN Bus module** mounted o
 
 | Feature | Description |
 |---|---|
-| 📡 Wireless Data | Real-time acquisition via LoRa E22 RF module |
+| 📡 Wireless Data | Real-time acquisition via LoRa E32 RF module |
 | 🔌 CAN Bus | Direct vehicle data access through MCP2515 |
 | 🏎️ Speed | Real-time speed monitoring (km/h) |
 | ⚡ Voltage | Battery voltage tracking with circular gauge |
@@ -67,7 +67,7 @@ The system reads live vehicle data from the **MCP2515 CAN Bus module** mounted o
 ```
 Platform   →  Windows Forms (.NET / C#)
 Hardware   →  MCP2515 CAN Bus Controller
-           →  LoRa E22 (433 / 868 MHz) RF Modules
+           →  LoRa E32 (433 MHz) RF Modules
 Protocol   →  CAN Bus → UART → LoRa RF → Serial Port (COM)
 Data Log   →  CSV  (Time ; Speed ; Voltage ; Temperature ; Energy)
 UI         →  Circular Progress Bars · Live Charts · Multi-Form Navigation
